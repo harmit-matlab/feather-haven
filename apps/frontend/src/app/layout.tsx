@@ -1,6 +1,7 @@
 import './global.css';
 import { QueryProvider } from '@/components/providers/QueryProvider';
 import { LanguageProvider } from '@/components/providers/LanguageProvider';
+import { ThemeProvider } from '@/components/providers/ThemeProvider';
 import { SonnerToaster, Toaster } from '@/components';
 
 export const metadata = {
@@ -18,13 +19,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body>
         <QueryProvider>
           <LanguageProvider>
-            {children}
-            <SonnerToaster />
-            <Toaster />
+            <ThemeProvider>
+              {children}
+              <SonnerToaster />
+              <Toaster />
+            </ThemeProvider>
           </LanguageProvider>
         </QueryProvider>
       </body>

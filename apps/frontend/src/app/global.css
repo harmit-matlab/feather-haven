@@ -2,7 +2,7 @@
 
 @theme {
   /* =============================================
-     THEME COLORS - Bird Sanctuary
+     THEME COLORS - Bird Sanctuary (Light)
      ============================================= */
 
   /* Semantic Colors (OKLCH) - Nature-inspired green/teal palette */
@@ -94,6 +94,52 @@
       transform: translateY(0);
     }
   }
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-background: oklch(14% 0.02 160);
+  --color-foreground: oklch(93% 0.01 150);
+
+  --color-card: oklch(18% 0.02 160);
+  --color-card-foreground: oklch(93% 0.01 150);
+
+  --color-popover: oklch(18% 0.02 160);
+  --color-popover-foreground: oklch(93% 0.01 150);
+
+  --color-primary: oklch(55% 0.14 160);
+  --color-primary-foreground: oklch(100% 0 0);
+
+  --color-secondary: oklch(22% 0.02 160);
+  --color-secondary-foreground: oklch(93% 0.01 150);
+
+  --color-muted: oklch(20% 0.02 160);
+  --color-muted-foreground: oklch(60% 0.02 150);
+
+  --color-accent: oklch(22% 0.03 155);
+  --color-accent-foreground: oklch(93% 0.01 150);
+
+  --color-destructive: oklch(55% 0.22 25);
+  --color-destructive-foreground: oklch(100% 0 0);
+
+  --color-border: oklch(25% 0.02 160);
+  --color-input: oklch(25% 0.02 160);
+  --color-ring: oklch(55% 0.14 160);
+
+  --color-success: oklch(55% 0.15 145);
+  --color-success-foreground: oklch(100% 0 0);
+
+  --color-warning: oklch(75% 0.15 85);
+  --color-warning-foreground: oklch(25% 0.05 85);
+
+  --color-sidebar: oklch(16% 0.02 160);
+  --color-sidebar-foreground: oklch(65% 0.02 150);
+  --color-sidebar-primary: oklch(55% 0.14 160);
+  --color-sidebar-primary-foreground: oklch(100% 0 0);
+  --color-sidebar-accent: oklch(20% 0.03 155);
+  --color-sidebar-accent-foreground: oklch(93% 0.01 150);
+  --color-sidebar-border: oklch(23% 0.02 160);
+  --color-sidebar-ring: oklch(55% 0.14 160);
 }
 
 @layer base {
