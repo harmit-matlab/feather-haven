@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+
+@theme {
+  /* =============================================
+     THEME COLORS - Bird Sanctuary
+     ============================================= */
+
+  /* Semantic Colors (OKLCH) - Nature-inspired green/teal palette */
+  --color-background: oklch(98% 0.005 150);
+  --color-foreground: oklch(18% 0.02 150);
+
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(18% 0.02 150);
+
+  --color-popover: oklch(100% 0 0);
+  --color-popover-foreground: oklch(18% 0.02 150);
+
+  --color-primary: oklch(45% 0.14 160);
+  --color-primary-foreground: oklch(100% 0 0);
+
+  --color-secondary: oklch(94% 0.02 150);
+  --color-secondary-foreground: oklch(25% 0.02 150);
+
+  --color-muted: oklch(94% 0.01 150);
+  --color-muted-foreground: oklch(50% 0.02 150);
+
+  --color-accent: oklch(92% 0.03 155);
+  --color-accent-foreground: oklch(25% 0.02 150);
+
+  --color-destructive: oklch(55% 0.22 25);
+  --color-destructive-foreground: oklch(100% 0 0);
+
+  --color-border: oklch(88% 0.01 150);
+  --color-input: oklch(88% 0.01 150);
+  --color-ring: oklch(45% 0.14 160);
+
+  --color-success: oklch(55% 0.15 145);
+  --color-success-foreground: oklch(100% 0 0);
+
+  --color-warning: oklch(75% 0.15 85);
+  --color-warning-foreground: oklch(25% 0.05 85);
+
+  /* Sidebar Colors */
+  --color-sidebar: oklch(96% 0.01 150);
+  --color-sidebar-foreground: oklch(35% 0.02 150);
+  --color-sidebar-primary: oklch(45% 0.14 160);
+  --color-sidebar-primary-foreground: oklch(100% 0 0);
+  --color-sidebar-accent: oklch(92% 0.03 155);
+  --color-sidebar-accent-foreground: oklch(25% 0.02 150);
+  --color-sidebar-border: oklch(90% 0.01 150);
+  --color-sidebar-ring: oklch(45% 0.14 160);
+
+  /* =============================================
+     END THEME COLORS
+     ============================================= */
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  /* Animation mapping */
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+  --animate-fade-in: fade-in 0.5s ease-in-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family:
+      -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  }
+}
